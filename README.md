@@ -32,9 +32,3 @@ podcaster/
 
 
 ## Figma Prototype
-
-https://res.cloudinary.com/dmonwbtuz/image/upload/v1796337373/Screenshot_2026-12-03_233532_capnfy.png
-
-https://res.cloudinary.com/dmonwbtuz/image/upload/v1796337375/Screenshot_2026-12-03_233542_bquavu.png
-
-https://res.cloudinary.com/dmonwbtuz/image/upload/v1796337374/Screenshot_2026-12-03_233547_ggyojo.png
