@@ -32,3 +32,9 @@ podcaster/
 
 
 ## Figma Prototype
+
+<img width="491" height="763" alt="Screenshot 2026-12-03 233532" src="https://github.com/user-attachments/assets/e11b7cfb-7979-4616-8c4d-5e3f00ce82bc" />
+
+<img width="779" height="556" alt="Screenshot 2026-12-03 233542" src="https://github.com/user-attachments/assets/913e6863-6977-4749-8838-bf81fa29c59e" />
+
+<img width="781" height="555" alt="Screenshot 2026-12-03 233547" src="https://github.com/user-attachments/assets/949ffcc4-441c-4c36-9f38-66504cac914d" />
