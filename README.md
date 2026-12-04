@@ -38,3 +38,10 @@ podcaster/
 <img width="779" height="556" alt="Screenshot 2026-12-03 233542" src="https://github.com/user-attachments/assets/913e6863-6977-4749-8838-bf81fa29c59e" />
 
 <img width="781" height="555" alt="Screenshot 2026-12-03 233547" src="https://github.com/user-attachments/assets/949ffcc4-441c-4c36-9f38-66504cac914d" />
+
+
+## W3C
+
+Just a quick note! It passes the W3C validator :)
+
+<img width="1880" height="106" alt="image" src="https://github.com/user-attachments/assets/adca34f0-6201-4504-81cc-2d0b94a84386" />
